@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o lar_mod_forge_1.20.1.zip
+      - run: unzip -o lar_mod*.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
